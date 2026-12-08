@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-115730-2454-ZelinskyZhangConjecture22DivisorLogSumBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $\\tau(n)$ count its positive divisors. Define\n\n$$\nv(n)=\\sum_{\\substack{d\\mid n\\\\d>1}}\\frac{1}{d}\\log\\!\\left(\\frac{\\tau(n)-1}{d}\\right).\n$$\n\nFor every $n$ satisfying the hypotheses below, is $v(n)\\geq\\frac{1}{p^2}$, where $p$ is the smallest prime factor of $n$?",
+          "title": "Zelinsky–Zhang Conjecture 22 on a divisor-weighted logarithmic sum",
+          "value": "The conjecture asks whether the smallest prime factor gives a positive lower bound for a logarithmic sum whose weights and terms depend on the full divisor set."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，用 $\\tau(n)$ 表示其正因子个数，并定义\n\n$$\nv(n)=\\sum_{\\substack{d\\mid n\\\\d>1}}\\frac{1}{d}\\log\\!\\left(\\frac{\\tau(n)-1}{d}\\right).\n$$\n\n对满足下列假设的每个 $n$，令 $p$ 为 $n$ 的最小素因子。是否总有 $v(n)\\geq\\frac{1}{p^2}$？",
+          "title": "Zelinsky–Zhang 猜想 22：因子加权对数和的下界",
+          "value": "该猜想询问能否仅用最小素因子给出一个正的下界，而对数和的权重和各项取值取决于整数的全部正因子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Joshua Zelinsky",
+          "Kyle Zhang"
+        ],
+        "locator": "arXiv:2501.04209v2, §5, printed p. 14, Conjecture 22. The definition of v(n) is on the same page immediately before Proposition 20.",
+        "path": "README.md",
+        "prior_credit": "Joshua Zelinsky and Kyle Zhang posed the lower bound as Conjecture 22 in 2025. TrureTuring supplied a formal refutation of the published universal claim using n = 6.",
+        "revision": "3470d31e0ed18b7030c779dbb928a80e29db4d94",
+        "sha256": "7c185d6cc14bc3ea930ba63c9368d7a29217a273bb3d40d2b648ddf46e8f84a5"
+      },
+      "state": "preparing",
+      "target_digest": "6f66a079cc7feae7a76b41530c34408109bac73635c0fbdfdf6a757ac04e8827"
+    }
+  }
 }
