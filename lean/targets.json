@@ -24,6 +24,30 @@
           "value": "该猜想询问能否仅用最小素因子给出一个正的下界，而对数和的权重和各项取值取决于整数的全部正因子。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero fails positivity and one belongs to the exclusion set. Every admissible n has at least two divisors and an existing least prime factor.",
+        "correspondence": {
+          "conclusion": "For p the smallest prime factor of n, v(n) ≥ 1/p².",
+          "correspondence": "Natural numbers with 0 < n express the positive domain. Finset nonmembership gives the printed exclusions. The target sum, least prime factor, and inequality agree with the original definition and conclusion.",
+          "definitions": "The positive-divisor count τ(n) is defined in Proposition 18. The display defining v(n) sums over d | n with d > 1, with weight 1/d and natural log of (τ(n) − 1)/d.",
+          "hypotheses": "The input is a positive integer outside {1, 12, 24, 30, 36, 48, 60, 72, 120, 180, 240, 360}.",
+          "reviewer": "site-review-xQYdXf4xtjBkadr59l7a7uNnK6FKUECBSzzlXwjuTPE",
+          "scope": "The full printed Conjecture 22. The adjacent Proposition 21 concerns perfect numbers and the distinct inequality v(n) ≥ 1/(2p²).",
+          "source_statement": "Joshua Zelinsky and Kyle Zhang, arXiv:2501.04209v2 (6 February 2025), §5, printed page 14, Conjecture 22 and the display defining v(n) before Proposition 20."
+        },
+        "dependencies": "The source is arXiv:2501.04209v2, Proposition 18 and §5 before Proposition 20 through Conjecture 22. The Lean target depends on Mathlib. The checked refutation invokes TrureTuring’s fixed result.",
+        "domains": "The input and positive divisors are natural numbers. The logarithms, quotients, and inequality are real-valued.",
+        "evidence": {
+          "audit_sha256": "b6814af74b2de65954332013b3e4435ad4312022f95c8f0081e34f927fa3fb15",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9e706bae80327ced15abe33ea25231274b2cfa7c3334a2a60288afdacd5924b4"
+        },
+        "nonvacuity": "For n = 6 the hypotheses hold, the least prime factor is 2, and the divisor sum is strictly less than 1/4.",
+        "preparer": "site-publication-3470d31e0ed18b7030c779dbb928a80e29db4d94",
+        "reviewer": "site-review-xQYdXf4xtjBkadr59l7a7uNnK6FKUECBSzzlXwjuTPE",
+        "source_sha256": "7c185d6cc14bc3ea930ba63c9368d7a29217a273bb3d40d2b648ddf46e8f84a5",
+        "target_digest": "6f66a079cc7feae7a76b41530c34408109bac73635c0fbdfdf6a757ac04e8827"
+      },
       "source": {
         "authors": [
           "Joshua Zelinsky",
@@ -35,7 +59,7 @@
         "revision": "3470d31e0ed18b7030c779dbb928a80e29db4d94",
         "sha256": "7c185d6cc14bc3ea930ba63c9368d7a29217a273bb3d40d2b648ddf46e8f84a5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6f66a079cc7feae7a76b41530c34408109bac73635c0fbdfdf6a757ac04e8827"
     }
   }

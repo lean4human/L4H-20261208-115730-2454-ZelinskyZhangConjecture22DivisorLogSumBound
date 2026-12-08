@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An admissible n has n > 1, so τ(n) ≥ 2 and the logarithm's argument is positive. The natural subtraction followed by a real cast equals subtraction in ℝ there.",
+      "clause": "divisor-sum",
+      "conclusion": "The real-valued sum agrees term by term with the displayed definition of v(n) on the source domain.",
+      "definitions": "Nat.divisors lists all positive divisors for positive n, its cardinality is τ(n), the filter keeps d > 1, and each summand uses the real reciprocal of d and the natural logarithm of (τ(n) − 1)/d.",
+      "dependencies": "Mathlib supplies Nat.divisors, Finset.card and sum, coercions to ℝ, and Real.log.",
+      "hypotheses": "The target uses the definition only after establishing positivity and membership outside the exclusion set.",
+      "nonvacuity": "At n = 6 the retained divisors are 2, 3 and 6, and τ(6) = 4.",
+      "quantifiers": "The definition applies to each natural n and the target uses it for every admissible positive n.",
+      "scope_and_credit": "The definition is in §5, printed page 14 before Proposition 20. The divisor count appears in Proposition 18 on page 13. Both are by Joshua Zelinsky and Kyle Zhang.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Positivity excludes 0. The listed exception 1 makes n > 1 and ensures the smallest prime factor is defined.",
+      "clause": "positive-domain-and-exclusions",
+      "conclusion": "The proposition asserts the bound for all integers in the specified domain.",
+      "definitions": "The finite set lists exactly the twelve printed exceptions.",
+      "dependencies": "The natural-number order and Mathlib finite set membership suffice.",
+      "hypotheses": "Positivity and exclusion-set nonmembership are the full premises of Conjecture 22.",
+      "nonvacuity": "The integer 6 is positive and outside the exception set.",
+      "quantifiers": "For every natural n, both premises imply the claimed inequality. Positive naturals represent the positive integers.",
+      "scope_and_credit": "Conjecture 22 in arXiv:2501.04209v2 gives this domain. Proposition 21 has its own perfectness premise.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The minimum prime factor is at least 2 on this domain, so the reciprocal denominator is nonzero.",
+      "clause": "prime-factor-lower-bound",
+      "conclusion": "The Lean order is 1/p² ≤ v(n), which is the printed v(n) ≥ 1/p².",
+      "definitions": "Nat.minFac gives the least prime factor of n > 1. The reciprocal and square are expressed over ℝ.",
+      "dependencies": "The target uses Mathlib's Nat.minFac and real order. A separate TrureTuring theorem proves the negation.",
+      "hypotheses": "The same positivity and exclusion premises govern the lower bound.",
+      "nonvacuity": "For n = 6, p = 2 and the fixed Lean certificate gives a strict violation of the required lower bound 1/4.",
+      "quantifiers": "The inequality is quantified over every admissible n with its own least prime factor.",
+      "scope_and_credit": "Joshua Zelinsky and Kyle Zhang posed the claim. TrureTuring supplied the formal refutation at 319003fd4fb142c40fd66dcc33ac1295944461b1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9e706bae80327ced15abe33ea25231274b2cfa7c3334a2a60288afdacd5924b4",
+  "repository": "lean4human/L4H-20261208-115730-2454-ZelinskyZhangConjecture22DivisorLogSumBound",
+  "reviewer_operation": "site-review-xQYdXf4xtjBkadr59l7a7uNnK6FKUECBSzzlXwjuTPE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The manuscript preserves the definition of v(n), all twelve exclusions, the full positive domain, the least prime factor, and the direction and normalization of the universal bound. Both publication translations match the manuscript and exact registered Lean file. The paper poses this claim as a conjecture. The fixed TrureTuring refutation is credited as later work.",
+  "source_digest": "7c185d6cc14bc3ea930ba63c9368d7a29217a273bb3d40d2b648ddf46e8f84a5",
+  "target_id": "proposition"
+}
